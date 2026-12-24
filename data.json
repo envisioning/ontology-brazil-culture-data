@@ -69,7 +69,7 @@
     "language": "pt",
     "updated_at": "2026-12-22T21:00:00Z"
   },
-  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><g transform=\"rotate(0 6 6)\"><path data-seed=\"3 2\" d=\"M0 0H3Q5.5 0 5.5 2.5V5.5Z\"/></g><g transform=\"rotate(90 6 6)\"><path data-seed=\"3 2\" d=\"M0 0H3Q5.5 0 5.5 2.5V5.5Z\"/></g><g transform=\"rotate(180 6 6)\"><path data-seed=\"3 2\" d=\"M0 0H3Q5.5 0 5.5 2.5V5.5Z\"/></g><g transform=\"rotate(270 6 6)\"><path data-seed=\"3 2\" d=\"M0 0H3Q5.5 0 5.5 2.5V5.5Z\"/></g></svg>",
+  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>@media(prefers-reduced-motion:no-preference){svg[data-forma] > g{animation:spawn .56s cubic-bezier(.36,.05,.16,1) both}}@keyframes spawn{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(125% at 50% 50%)}}</style><g style=\"animation-delay:0ms\"><path d=\"M1 1H5v1H1ZM10 1H11v1H10Z\"/></g><g style=\"animation-delay:45ms\"><path d=\"M2 2H6v1H2ZM9 2H11v1H9Z\"/></g><g style=\"animation-delay:90ms\"><path d=\"M3 3H6v1H3ZM8 3H11v1H8Z\"/></g><g style=\"animation-delay:135ms\"><path d=\"M4 4H6v1H4ZM7 4H11v1H7Z\"/></g><g style=\"animation-delay:180ms\"><path d=\"M7 5H10v1H7Z\"/></g><g style=\"animation-delay:225ms\"><path d=\"M2 6H5v1H2Z\"/></g><g style=\"animation-delay:270ms\"><path d=\"M1 7H5v1H1ZM6 7H8v1H6Z\"/></g><g style=\"animation-delay:315ms\"><path d=\"M1 8H4v1H1ZM6 8H9v1H6Z\"/></g><g style=\"animation-delay:360ms\"><path d=\"M1 9H3v1H1ZM6 9H10v1H6Z\"/></g><g style=\"animation-delay:405ms\"><path d=\"M1 10H2v1H1ZM7 10H11v1H7Z\"/></g></svg>",
   "translations": {
     "pt": {
       "Area of life": "Área da vida",
