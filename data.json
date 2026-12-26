@@ -8,7 +8,7 @@
     "url": "https://www.envisioning.com",
     "locale": "pt-BR",
     "sector": "Open scan of a country's culture",
-    "summary": "People in Brazil keep inventing dances, words, dishes, games and ways to pray. Most of it starts in one town or one group. This map shows what is starting, where it was first seen, and whether it spreads, changes or fades.",
+    "summary": "People in Brazil keep inventing dances, words, dishes, games and ways to pray. Most of it starts in one town or one group. This map shows what is starting, where it was first seen, and whether it spreads, changes or fades. It is an independent map from public pages.",
     "latest_read": {
       "sentences": [
         {
@@ -175,7 +175,7 @@
       "Where we read about the South": "Onde lemos sobre o Sul",
       "Signals of Brazilian Culture": "Sinais da cultura brasileira",
       "Open scan of a country's culture": "Leitura aberta da cultura de um país",
-      "People in Brazil keep inventing dances, words, dishes, games and ways to pray. Most of it starts in one town or one group. This map shows what is starting, where it was first seen, and whether it spreads, changes or fades.": "No Brasil se inventam o tempo todo danças, palavras, pratos, jogos e jeitos de rezar. Quase tudo começa numa cidade ou num grupo. Este mapa mostra o que está começando, onde foi visto primeiro e se cresce, muda ou some.",
+      "People in Brazil keep inventing dances, words, dishes, games and ways to pray. Most of it starts in one town or one group. This map shows what is starting, where it was first seen, and whether it spreads, changes or fades. It is an independent map from public pages.": "No Brasil se inventam o tempo todo danças, palavras, pratos, jogos e jeitos de rezar. Quase tudo começa numa cidade ou num grupo. Este mapa mostra o que está começando, onde foi visto primeiro e se cresce, muda ou some. É um mapa independente, feito a partir de páginas públicas.",
       "Women are starting their own rides, circles, battles and carnival crews inside traditions that men led.": "Mulheres criam as próprias cavalgadas, rodas, batalhas e turmas de carnaval em tradições que homens conduziam.",
       "Churches bring street dance, running and June parties inside, and argue about where to stop.": "Igrejas trazem para dentro o passinho, a corrida e a festa junina, e discutem onde parar.",
       "The aura contests went from the phone to town squares in weeks.": "Os campeonatos de aura foram do celular para a praça em semanas.",
@@ -4250,7 +4250,7 @@
       "added_at": "2026-12-22"
     }
   ],
-  "built_at": "2026-12-24T16:47:16.354Z",
+  "built_at": "2026-12-25T21:11:56.996Z",
   "implications": [
     {
       "id": "imp-20261211-prosecutor-led-operation-on-recife-s-rua-da-feir",
@@ -13858,8 +13858,8 @@
         ]
       },
       "window": {
-        "from": "2025-12-24",
-        "to": "2026-12-24"
+        "from": "2025-12-25",
+        "to": "2026-12-25"
       },
       "slices": [
         {
@@ -15836,7 +15836,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:brazil-culture",
-    "checked_at": "2026-12-24T16:47:16.334Z",
+    "checked_at": "2026-12-25T21:11:56.947Z",
     "gaps": [
       {
         "kind": "stale_measure",
