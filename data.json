@@ -16633,6 +16633,142 @@
   },
   "edition": "public",
   "research": {
+    "tech:c2pa-content-credentials-4e597b0d-6942-4cb1-927d-ab90f4fbafe2": {
+      "level": 8,
+      "explainer": "c2pa-content-credentials",
+      "explainer_text": {
+        "headline": "A signed history travels with the file, so tampering leaves evidence.",
+        "caption": "Software can check the signature and show the media's lineage, but an editor that strips the metadata removes that history."
+      },
+      "description": [
+        "C2PA / Content Credentials uses digital signatures and structured manifests to document how a piece of digital media was captured, edited, or synthesized by AI, allowing viewers and platforms to inspect its chain of custody.",
+        "Supported by major camera manufacturers, creative software suites, cloud providers, and frontier AI labs, C2PA is becoming the de facto web provenance standard—paired with durable watermarks to recover credentials when platforms strip file metadata."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2019-11-04",
+          "event": "Adobe, The New York Times Company and Twitter announced the Content Authenticity Initiative to develop an industry standard for digital content attribution.",
+          "confidence": "low",
+          "source": {
+            "url": "https://blog.adobe.com/en/publish/2019/11/04/content-authenticity-initiative",
+            "title": "Introducing the Content Authenticity Initiative"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2020-08-03",
+          "event": "The CAI published the white paper 'Setting the Standard for Content Attribution', which proposes cryptographically sealed assertions and claims for who, what and how.",
+          "confidence": "high",
+          "source": {
+            "url": "https://blog.adobe.com/en/publish/2020/08/03/cai-achieves-milestone-white-paper-sets-the-standard-for-content-attribution",
+            "title": "CAI Achieves Milestone: White Paper Sets the Standard for Content Attribution"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2020-10-20",
+          "event": "Adobe unveiled a preview of the CAI attribution tool in Photoshop and Behance, available to select customers in pre-release.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.adobe.com/en/publish/2020/10/20/content-authenticity-initiative-unveils-content-attribution-tool-within-photoshop-behance",
+            "title": "The Content Authenticity Initiative unveils content attribution tool within Photoshop and Behance"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2020-12-08",
+          "event": "Adobe, Qualcomm and Truepic showed the first end-to-end CAI implementation, from capture through Photoshop editing to publishing. A photojournalist took the first photos with it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://contentauthenticity.org/blog/restoring-trust-in-the-age-of-disinformation-the-cai-year-in-review-2020",
+            "title": "Restoring Trust in the Age of (Dis)Information: The CAI Year in Review 2020"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2021-10-26",
+          "event": "Adobe released Content Credentials in beta to all Photoshop users, with Behance and Adobe Stock support and the Verify site.",
+          "confidence": "high",
+          "source": {
+            "url": "https://contentauthenticity.org/blog/a-new-chapter-for-content-authenticity-photoshop-at-adobe-max-2021",
+            "title": "A new chapter for content authenticity: Photoshop at Adobe MAX 2021"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-10-18",
+          "event": "Adobe made Content Credentials available to all individual Creative Cloud subscribers in Photoshop, after the 2021 beta.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.adobe.com/en/publish/2022/10/18/major-steps-forward-cai-partnerships-leica-nikon-new-content-credentials-features-photoshop-beyond-max-2022",
+            "title": "Major steps forward for the CAI: partnerships with Leica and Nikon, new Content Credentials features in Photoshop and beyond"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "Blockchains can be used as a universal index of content authorship and edits.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Content Provenance and Permanent Archiving",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-371"
+        },
+        {
+          "year": 2021,
+          "statement": "Blockchains can be used as a universal index of content authorship and edits.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Content Provenance and Permanent Archiving",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-331"
+        },
+        {
+          "year": 2022,
+          "statement": "Blockchain-based applications are being used to track the origins of content online and permanently store original assets, improving the ability of consumers and businesses to authenticate information.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Provenance and Authentication",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-396"
+        },
+        {
+          "year": 2023,
+          "statement": "Blockchain-based applications that track origins of digital content and permanently store original assets have been in use for years, and are now maturing.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Digital Content Provenance and Authentication",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-250"
+        },
+        {
+          "year": 2024,
+          "statement": "As more and more platforms adopt AI, it becomes increasingly important for users to be able to verify the origin and authenticity of digital content.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Content Provenance and Authentication",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-125"
+        },
+        {
+          "year": 2025,
+          "statement": "The rise of artificial intelligence and sophisticated content manipulation tools has created new challenges for businesses in verifying the authenticity of digital media.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Content Provenance and Authentication",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-146"
+        }
+      ]
+    },
     "tech:regenerative-tourism-marketplaces-8abc5397-e6e3-42ed-a60b-f58867789b0a": {
       "level": 7,
       "explainer": "regenerative-tourism-marketplaces",
@@ -17159,6 +17295,140 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2026-010"
+        }
+      ]
+    },
+    "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f": {
+      "level": 7,
+      "explainer": "accessible-tourism-assistants",
+      "explainer_text": {
+        "headline": "The assistant matches places and routes to a traveler’s needs, then reroutes when something is disrupted.",
+        "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
+      },
+      "description": [
+        "AI tools that personalize travel planning and navigation for travelers with disabilities, integrating AI, geospatial mapping, and assistive technologies. These systems combine computer vision, NLP, and machine learning to analyze accessibility features and user needs, creating detailed maps of accessible routes and venues. They address the significant barriers faced by travelers with disabilities, offering end-to-end journey support from research to real-time navigation.",
+        "These assistants fill a critical gap in the travel industry, which has historically underserved the global population with disabilities. Traditional resources lack the granular, reliable accessibility information needed for confident travel planning. The technology provides real-time alerts for disruptions and dynamic rerouting, enhancing user independence and safety. For tourism operators, it offers a competitive advantage by enabling better preparation for guests with specific needs.",
+        "Early implementations are seen in major cities and tourism hubs, with collaborations between governments and advocacy groups. Transportation networks and booking platforms are incorporating accessibility routing and filters. The technology shows promise with augmented reality for complex environments. As awareness of inclusive tourism grows, investment is increasing, pointing towards a future where accessibility data is as fundamental as pricing and availability."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2010-12",
+          "event": "Simon Darcy (UTS) surveyed 566 people with disabilities. He found that the type of disability and the level of support needs determine which accessibility criteria and information formats a traveler needs. This is the principle behind detailed, personalized accessibility information.",
+          "confidence": "low",
+          "source": {
+            "url": "https://opus.lib.uts.edu.au/handle/10453/13991",
+            "title": "Inherent complexity: Disability, accessible tourism and accommodation information preferences"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2011-03",
+          "event": "Buhalis and Michopoulou drew on 16 focus groups to propose ICT with profiling and personalisation. With it, travelers with disabilities state their needs and destinations give matching accessibility information. The paper is a design study with no system test.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://staffprofiles.bournemouth.ac.uk/display/journal-article/15141",
+            "title": "Information-enabled tourism destination marketing: Addressing the accessibility market"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2014-10",
+          "event": "UW Makeability Lab presented Tohme at UIST 2014. It combines crowdsourcing, computer vision and machine learning to find curb ramps in Google Street View scenes (1,086 scenes, four cities). The CV part alone found 67% of curb ramps.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://makeabilitylab.cs.washington.edu/media/publications/Hara_TohmeDetectingCurbRampsInGoogleStreetViewUsingCrowdsourcingComputerVisionAndMachineLearning_UIST2014.pdf",
+            "title": "Tohme: Detecting Curb Ramps in Google Street View Using Crowdsourcing, Computer Vision, and Machine Learning"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2025-09",
+          "event": "OmniAcc paper (arXiv 2509.07220, 2025-09-08) describes a prototype combining GPT-4, satellite imagery and OpenStreetMap to map wheelchair-accessible features, with personalized routing, hands-free navigation and accessibility Q&A. Crosswalk detection accuracy was 97.5%.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.arxiv.org/abs/2509.07220",
+            "title": "OmniAcc: Personalized Accessibility Assistant Using Generative AI"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2025-11-25",
+          "event": "University of Turin reported CARES, an AI-driven trip planner for autistic adults. It plans personalized itineraries from the sensory features of places. The team tested it with 14 autistic adults (IJHCS, DOI 10.1016/j.ijhcs.2025.103696).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1016/j.ijhcs.2025.103696",
+            "title": "Human-centered AI for inclusive tourism: enhancing travel planning for adults with autism spectrum disorder"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2026-02-18",
+          "event": "Experience Grand Rapids launched an AI accessibility travel agent, built with Wheel the World, for travelers with disabilities in Kent County, Michigan. It answers trip-planning and accessibility questions about hotels, restaurants and attractions. It says it is the first destination to do so.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.experiencegr.com/media-articles/post/first-in-the-world-to-launch-ai-accessibility-travel-tool/",
+            "title": "Experience Grand Rapids partners with Wheel the World to help travelers with disabilities plan with confidence"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Several new tools aim to use AI to help empower people with disabilities.",
+          "verdict": null,
+          "about": {
+            "title": "AI-Empowered People",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-094"
+        }
+      ]
+    },
+    "tech:digital-destination-twins-231f2626-f5ba-4446-a903-7fd4b24109a3": {
+      "level": 7,
+      "explainer": "digital-destination-twins",
+      "explainer_text": {
+        "headline": "A virtual copy of a destination lets managers try a crowd plan before putting it on the streets.",
+        "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
+      },
+      "description": [
+        "Digital destination twins are sophisticated virtual replicas of tourist destinations, integrating 3D modeling, real-time data (IoT, mobile, social media), and simulation technologies. They create a dynamic digital mirror of a city or region, using GIS, computer vision, and machine learning to render visitor movements, infrastructure use, and environmental conditions. These living simulations go beyond static maps, reflecting current conditions and projecting future scenarios to address challenges like overtourism.",
+        "By enabling destination managers to visualize and anticipate crowd dynamics, these twins facilitate proactive optimization. Planners can test scenarios like adjusting attraction hours or redirecting visitors in the virtual environment before physical implementation. This transforms reactive management into proactive strategies, allowing for more even visitor distribution, identification of infrastructure bottlenecks, and better resource management. Applications include real-time capacity monitoring, predictive modeling of visitor patterns, and emergency planning.",
+        "Early implementations in major tourist cities are integrating smart city data with tourism metrics. The technology supports sustainable tourism by calculating environmental footprints of different visitor scenarios and optimizing resource collection. As destinations balance economic recovery with sustainability, digital twins are becoming essential for data-driven management, with future convergence with AR suggesting enhanced individual tourist experiences."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2021",
+          "event": "Yang et al. formulated a digital-twin-based smart cultural tourism service scenario for the city of Guilin, a theoretical design study.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/html/2502.00002v1",
+            "title": "Digital twins in tourism: a systematic literature review"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2024-03-07",
+          "event": "The Dénia city council runs a tourism digital twin built with Invat·tur and Esri. It uses municipal data and pedestrian-count and tourist-concentration data, and several departments (IT, Urban Planning, Beaches, Environment, Local Police) use it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.esmartcity.es/2024/03/07/gemelo-digital-denia-monitoriza-datos-turisticos-mejorar-planificacion-gestion-promocion-destino",
+            "title": "Gemelo digital de Denia monitoriza datos turísticos para mejorar la planificación, gestión y promoción del destino"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
         }
       ]
     },
@@ -17897,118 +18167,6 @@
         }
       ]
     },
-    "tech:spatial-journalism-d65b695f-6a11-4a9e-a6e6-d59d4cf39810": {
-      "level": 7,
-      "explainer": "spatial-journalism",
-      "explainer_text": {
-        "headline": "Volumetric video records a news scene in 3D, so the viewer can move around inside it.",
-        "caption": "With spatial audio, a distant event can feel present instead of staying behind a flat screen."
-      },
-      "description": [
-        "Spatial journalism immerses audiences in news events using volumetric video and spatial audio, creating a sense of embodied presence. This technology captures environments and subjects in 3D, allowing viewers to explore scenes with six degrees of freedom, moving beyond traditional flat screens. It addresses the empathy gap in reporting by enabling viewers to experience distant events, such as humanitarian crises or environmental disasters, as if they were present.",
-        "This approach is particularly valuable for underreported stories from remote or inaccessible regions. By transforming abstract statistics into tangible human experiences, spatial journalism aims to foster greater awareness and encourage action on global issues. Early implementations have emerged from collaborations between media outlets and immersive studios, with content distributed via VR headsets, WebXR platforms, and location-based installations.",
-        "As capture hardware becomes more accessible and distribution expands to mainstream devices, spatial journalism is poised to become a standard documentary tool. Its ability to create detailed 3D archives also offers a new form of historical documentation for future generations."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1980-06",
-          "event": "Marvin Minsky published 'Telepresence' in OMNI. The essay states the principle of high-quality sensory feedback that gives a person the sense of being present at a distant place. This is the presence principle that immersive news relies on.",
-          "confidence": "low",
-          "source": {
-            "url": "https://web.mit.edu/dxh/www/marvin/web.media.mit.edu/%7Eminsky/papers/Telepresence.html",
-            "title": "Telepresence (OMNI, June 1980)"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1995-03-31",
-          "event": "UCSD filed the 'Immersive video' patent (Moezzi, Katkere, Jain; priority 1995-03-31). It describes how multiple video views of a real scene are combined into a 3D video from which a viewer picks any viewpoint and watches a broadcast event as if present.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US5850352A",
-            "title": "US5850352A - Immersive video, including video hypermosaicing to generate from multiple video views of a scene a three-dimensional video mosaic"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2010",
-          "event": "de la Peña, Weil, Slater and colleagues published immersive journalism with a demonstration that puts participants in a first-person, embodied news scene (an offshore prison interrogation room).",
-          "confidence": "low",
-          "source": {
-            "url": "https://diposit.ub.edu/dspace/handle/2445/52803",
-            "title": "Immersive journalism: immersive virtual reality for the first-person experience of news"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-03",
-          "event": "Emblematic Group and PBS Frontline premiered After Solitary (Solitary Confinement) at SXSW. It combines photogrammetry and volumetric capture of a solitary cell, which viewers walk around, and it won the SXSW Jury Award.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://emblematicgroup.com/experiences/solitary-confinement",
-            "title": "Solitary Confinement (After Solitary)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-09",
-          "event": "The New York Times released a volumetric AR piece, Ashley Graham, in its iOS and Android app for New York Fashion Week. Metastage captured it with Microsoft's Mixed Reality Capture Studio and more than 100 cameras, and readers could view it from any angle.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.moguravr.com/nyt-model-ar/",
-            "title": "NYT model AR (Ashley Graham volumetric AR)"
-          }
-        }
-      ]
-    },
-    "tech:digital-olfaction-interfaces-47e2dd26-979a-4cbb-af33-a96ddf33e741": {
-      "level": 7,
-      "explainer": "digital-olfaction-interfaces",
-      "explainer_text": {
-        "headline": "A scent is recorded as a sensor signal and rebuilt from base aromatic compounds.",
-        "caption": "The rebuilt scent is an approximation, because natural odours hold a vast number of volatile compounds."
-      },
-      "description": [
-        "Digital olfaction interfaces merge chemical sensing, molecular synthesis, and HCI to digitally capture, transmit, and reproduce scents. They utilize electronic noses with chemical sensors to encode odors and scent delivery systems that reconstruct them from base aromatic compounds. Advanced systems employ microfluidic cartridges and machine learning to approximate complex natural scents. The primary challenge lies in accurately replicating the vast number of volatile compounds in natural odors.",
-        "In tourism and hospitality, these interfaces address the limitation of digital experiences engaging only sight and sound. By enabling \"sensory teleportation,\" they allow potential travelers to experience a destination's aromatic character, enhancing marketing and booking decisions. This technology also aids travel planning by identifying scent-sensitive environments and supports accessibility for remote or physically challenged individuals.",
-        "Early deployments are seen in high-end travel agencies and VR centers for booking conversion, and in museums for virtual heritage tours. Interest is growing from airlines and hotels for scent branding. As scent libraries and delivery mechanisms improve, digital olfaction may become standard in virtual travel platforms, altering destination marketing and traveler research."
-      ],
-      "history": [
-        {
-          "level": 4,
-          "reached_on": "1999",
-          "event": "DigiScents built the iSmell, a computer-controlled USB scent emitter with a cartridge of 128 primary odors, shown to the press as a prototype.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Digital_scent_technology",
-            "title": "Digital scent technology"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2004-07",
-          "event": "Kaori Web scent units were placed in K-Opticom internet cafés in Japan for a public trial, pairing web images with scents.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://gizmodo.com/kaori-web-internet-smell-o-vision-18646",
-            "title": "Kaori Web: internet smell-o-vision"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2012,
-          "statement": "Augmented olfaction starts to affect health care around 2020",
-          "verdict": "miss",
-          "about": {
-            "title": "Augmented olfaction",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-health-2012-050"
-        }
-      ]
-    },
     "tech:cultural-heritage-preservation-e2223d7b-d184-44de-9eca-9b3709ba2c53": {
       "level": 7,
       "explainer": "cultural-heritage-preservation",
@@ -18084,38 +18242,50 @@
         }
       ]
     },
-    "tech:gaming-as-cultural-technology-export-c55ec87d-69e9-46e0-ad94-8e35e00246af": {
-      "level": 9,
-      "explainer": "gaming-as-cultural-technology-export",
+    "tech:digital-olfaction-interfaces-47e2dd26-979a-4cbb-af33-a96ddf33e741": {
+      "level": 7,
+      "explainer": "digital-olfaction-interfaces",
       "explainer_text": {
-        "headline": "Japanese gaming exports a whole ecosystem, earning from hardware, ongoing subscriptions and mobile games.",
-        "caption": "Japan's government treats this overseas revenue as a growth pillar, and Nintendo's Switch 2, launched in 2025, reached 26.35 million units sold by September 2026."
+        "headline": "A scent is recorded as a sensor signal and rebuilt from base aromatic compounds.",
+        "caption": "The rebuilt scent is an approximation, because natural odours hold a vast number of volatile compounds."
       },
       "description": [
-        "Gaming has emerged as a significant Japanese cultural technology, generating substantial revenue across multiple streams. Unlike other cultural exports like anime or manga, gaming encompasses a broader ecosystem, including hardware sales, ongoing subscription services, and the vast mobile gaming market. Major Japanese firms like Capcom, known for franchises such as Monster Hunter and Resident Evil, consistently report strong financial results, underscoring the industry's commercial viability.",
-        "The success is further evidenced by hardware sales. Nintendo's Switch 2, launched in 2025, has already achieved 26.35 million units sold by September 2026, complementing the original Switch's impressive 157.20 million units. This demonstrates a robust and ongoing consumer demand for Japanese gaming hardware.",
-        "Furthermore, the Japanese government officially recognizes gaming as a key growth pillar, actively supporting its overseas content sales. This national policy, targeting international revenue for games and anime, aligns with the industry's commercial performance and positions gaming as a strategic element of Japan's economic future."
+        "Digital olfaction interfaces merge chemical sensing, molecular synthesis, and HCI to digitally capture, transmit, and reproduce scents. They utilize electronic noses with chemical sensors to encode odors and scent delivery systems that reconstruct them from base aromatic compounds. Advanced systems employ microfluidic cartridges and machine learning to approximate complex natural scents. The primary challenge lies in accurately replicating the vast number of volatile compounds in natural odors.",
+        "In tourism and hospitality, these interfaces address the limitation of digital experiences engaging only sight and sound. By enabling \"sensory teleportation,\" they allow potential travelers to experience a destination's aromatic character, enhancing marketing and booking decisions. This technology also aids travel planning by identifying scent-sensitive environments and supports accessibility for remote or physically challenged individuals.",
+        "Early deployments are seen in high-end travel agencies and VR centers for booking conversion, and in museums for virtual heritage tours. Interest is growing from airlines and hotels for scent branding. As scent libraries and delivery mechanisms improve, digital olfaction may become standard in virtual travel platforms, altering destination marketing and traveler research."
       ],
       "history": [
         {
-          "level": 8,
-          "reached_on": "1975-09-12",
-          "event": "Epoch released TV Tennis Electrotennis, the first video game console released in Japan, at 19,000 yen.",
+          "level": 4,
+          "reached_on": "1999",
+          "event": "DigiScents built the iSmell, a computer-controlled USB scent emitter with a cartridge of 128 primary odors, shown to the press as a prototype.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/TV_Tennis_Electrotennis",
-            "title": "TV Tennis Electrotennis"
+            "url": "https://en.wikipedia.org/wiki/Digital_scent_technology",
+            "title": "Digital scent technology"
           }
         },
         {
-          "level": 9,
-          "reached_on": "1990",
-          "event": "Japanese firms (Nintendo's NES, then Sony's PlayStation and others) led the world games market through the 1990s. Several Japanese suppliers sold hardware and software worldwide.",
-          "confidence": "low",
+          "level": 7,
+          "reached_on": "2004-07",
+          "event": "Kaori Web scent units were placed in K-Opticom internet cafés in Japan for a public trial, pairing web images with scents.",
+          "confidence": "medium",
           "source": {
-            "url": "https://nippon.com/en/in-depth/a04103",
-            "title": "Video Games: A Winning Strategy for Japan"
+            "url": "https://gizmodo.com/kaori-web-internet-smell-o-vision-18646",
+            "title": "Kaori Web: internet smell-o-vision"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2012,
+          "statement": "Augmented olfaction starts to affect health care around 2020",
+          "verdict": "miss",
+          "about": {
+            "title": "Augmented olfaction",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-health-2012-050"
         }
       ]
     },
@@ -18171,508 +18341,6 @@
             "url": "https://www.sarvam.ai/blogs/sarvam-dub",
             "title": "Sarvam Dub: State-of-the-Art Dubbing for Indian Languages"
           }
-        }
-      ]
-    },
-    "tech:content-provenance-watermarking-for-multimodal-media-9caad582-e528-438d-aecc-3eb3de32b64a": {
-      "level": 8,
-      "explainer": "content-provenance-watermarking-for-multimodal-media",
-      "explainer_text": {
-        "headline": "Each capture, edit and repackaging adds a signed record, so a file's origin can be checked.",
-        "caption": "Viewers can inspect that lineage and watermarks can help flag synthetic media, though stripped metadata or re-encoding can still break the chain."
-      },
-      "description": [
-        "Multimodal provenance stacks combine invisible watermarks, signed manifests (C2PA), and tamper-evident logs so every media asset carries a verifiable birth certificate. Cameras or render engines attach hashes plus sensor telemetry at capture; editing apps append entries describing color grading, caption edits, or AI upscaling; distribution platforms re-sign the manifest when packaging for broadcast or social. Viewers can click a badge to inspect the asset’s lineage, while automated filters down-rank media lacking provenance during breaking-news cycles.",
-        "Newsrooms, memory institutions, and AI labs are piloting joint pipelines: the BBC, Adobe, Microsoft, and Leica are embedding C2PA metadata directly into cameras; YouTube experiments with provenance badges for political content; and Hollywood unions want smart contracts that log how AI-generated shots enter a production. For generative models, watermarks baked into latent spaces allow detectors to flag synthetic assets even after compression, offering regulators a way to enforce disclosure rules.",
-        "The ecosystem sits at TRL 5: standards exist, but adoption and interoperability remain uneven. Some devices strip metadata, adversaries can crop or re-encode to break chains, and privacy advocates worry about geodata leaks. In response, the Coalition for Content Provenance and Authenticity, W3C, and ISO are finalizing manifest schemas, while watermark researchers pursue resilient frequency-domain methods. As elections and Hollywood labor agreements increasingly mandate provenance, expect these cryptographic supply chains to become default infrastructure for trustworthy storytelling."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1993",
-          "event": "Tirkel, Rankin, Van Schyndel, Osborne and others demonstrated embedding and extraction of a spread-spectrum digital watermark ('Electronic Water Mark', DICTA 93, Macquarie University).",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Digital_watermarking",
-            "title": "Digital watermarking"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1994-02",
-          "event": "Gary Friedman (NASA JPL) proposed a digital camera that signs each image with a private key so anyone can verify it was not altered.",
-          "confidence": "high",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19940027964",
-            "title": "The trustworthy digital camera: Restoring credibility to the photographic image"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2020-10-20",
-          "event": "Adobe and the CAI unveiled a preview of an attribution tool for Photoshop and Behance that adds tamper-evident creator and edit-history data, for select customers in pre-release.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.adobe.com/en/publish/2020/10/20/content-authenticity-initiative-unveils-content-attribution-tool-within-photoshop-behance",
-            "title": "The Content Authenticity Initiative unveils content attribution tool within Photoshop and Behance"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2021-10-26",
-          "event": "Content Credentials released in beta to all Photoshop users, with Behance, Adobe Stock and the CAI Verify site supporting them.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://contentauthenticity.org/blog/a-new-chapter-for-content-authenticity-photoshop-at-adobe-max-2021",
-            "title": "A New Chapter for Content Authenticity: Photoshop at Adobe MAX 2021"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2023-10-26",
-          "event": "Leica launched the M11-P, the first camera with Content Credentials (C2PA) built in, on sale globally from the launch day.",
-          "confidence": "high",
-          "source": {
-            "url": "https://blog.adobe.com/en/publish/2023/10/26/leica-launches-world-first-camera-with-content-credentials-built-in",
-            "title": "Leica launches world's first camera with Content Credentials built in"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Blockchain-based applications that track origins of digital content and permanently store original assets have been in use for years, and are now maturing.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Digital Content Provenance and Authentication",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-250"
-        },
-        {
-          "year": 2024,
-          "statement": "As more and more platforms adopt AI, it becomes increasingly important for users to be able to verify the origin and authenticity of digital content.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Content Provenance and Authentication",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-125"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of artificial intelligence and sophisticated content manipulation tools has created new challenges for businesses in verifying the authenticity of digital media.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Content Provenance and Authentication",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-146"
-        }
-      ]
-    },
-    "tech:spatial-operating-systems-5588c35c-e746-41d7-ada9-3de95fd3aa91": {
-      "level": 8,
-      "explainer": "spatial-operating-systems",
-      "explainer_text": {
-        "headline": "A spatial operating system pins apps and data to places in the room, not to a screen.",
-        "caption": "A maintenance guide can stay on its machine while the wearer moves, and still be there in a later session on another device."
-      },
-      "description": [
-        "Spatial operating systems organize applications and data within three-dimensional physical space, moving beyond the limitations of flat, screen-bound interfaces. Their core innovation lies in maintaining persistent spatial anchors, allowing digital objects to remain fixed to specific real-world locations across sessions and devices. This necessitates advanced environment mapping, precise localization, and distributed state management, processing inputs from depth cameras, IMUs, and environmental scanners, while supporting novel interaction methods like eye tracking, gestures, and voice.",
-        "These architectures address the cognitive overhead of context-switching between physical and digital realms in current mixed reality workflows. By enabling 'reality-resident computing,' spatial OS allow digital tools and information to exist stably within a user's environment, facilitating intuitive collaboration and new application models like persistent spatial annotations. This is particularly relevant for industries like manufacturing and healthcare, where overlaying digital information onto physical workspaces is crucial.",
-        "While still largely in development, early prototypes are emerging in industrial settings, showcasing applications such as spatial maintenance guides and full-scale architectural model manipulation. These systems are poised to become foundational for ambient computing, dissolving the boundaries between physical and digital spaces. However, widespread adoption is contingent on advancements in wearable hardware, particularly field-of-view, resolution, and battery life."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2003-06",
-          "event": "Simon Greenwold's MIT thesis defined spatial computing as interaction in which the machine retains and manipulates referents to real objects and spaces.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Spatial_computing",
-            "title": "Spatial computing"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2015-01-21",
-          "event": "Microsoft unveiled HoloLens with Windows Holographic and demonstrated it working with spatial mapping to the press.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Microsoft_HoloLens",
-            "title": "Microsoft HoloLens"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2016-03-30",
-          "event": "Microsoft shipped the HoloLens Development Edition with Windows Holographic to developers in the US and Canada at US$3,000.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Microsoft_HoloLens",
-            "title": "Microsoft HoloLens"
-          }
-        }
-      ]
-    },
-    "tech:community-networks-mesh-connectivity-ac14744a-ebf3-4e93-a5ab-ec0b8a368e5c": {
-      "level": 9,
-      "explainer": "community-networks-mesh-connectivity",
-      "explainer_text": {
-        "headline": "Locally owned nodes relay for each other, so traffic can route around a failed one.",
-        "caption": "Communities can build and maintain their own network step by step, including where commercial investment is lacking."
-      },
-      "description": [
-        "Community networks represent a fundamental shift in telecommunications, moving from centralized models to cooperative, locally-owned systems. They utilize mesh topologies where nodes connect to multiple others, creating a self-healing network resilient to single points of failure. Technical foundations often combine WiFi, LoRa, and TV white space spectrum, enabling incremental deployment and reducing reliance on expensive backhaul.",
-        "These networks are crucial for bridging the digital divide, particularly in underserved rural and low-income urban areas where commercial investment is lacking. By empowering local populations to build and maintain their own infrastructure, costs are dramatically reduced, and network priorities align with community needs. This fosters \"digital sovereignty,\" allowing communities control over their digital infrastructure and data.",
-        "Hundreds of initiatives globally demonstrate the viability of these models, with some deployments, such as those in Mexico, serving thousands. Ongoing research into protocols and integration with technologies like blockchain (as seen in 2023 work) suggests continued technical evolution. As connectivity demands rise, community-owned mesh networks offer a scalable, resilient complement to traditional infrastructure, especially where conventional approaches have failed."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1964-08",
-          "event": "RAND published Paul Baran's 'On Distributed Communications' memoranda. They describe a distributed, redundantly connected network that survives node and link loss and uses adaptive store-and-forward routing.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.rand.org/pubs/research_memoranda/RM3420.html",
-            "title": "On Distributed Communications"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2000-07",
-          "event": "Consume.net published a plan for a new, user-constructed network. Each node would hold a router and link over cheap 802.11 wireless Ethernet.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://bak.spc.org/consume",
-            "title": "consume.net project plan (created 25.07.2000)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2000",
-          "event": "MIT LCS Grid project, testbed version 1 (summer 2000): a handful of laptops with wireless cards ran an initial DSDV multi-hop routing implementation, built and debugged in the lab.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pdos.csail.mit.edu/archive/grid/testbed.html",
-            "title": "Grid testbed page"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2000-09",
-          "event": "Grid testbed version 2 (fall 2000 to spring 2001): mini-desktop Linux machines spread over the 5th floor of the lab, with no wired connection, reached the Internet only through wireless multi-hop DSDV routing.",
-          "confidence": "low",
-          "source": {
-            "url": "https://pdos.csail.mit.edu/archive/grid/testbed.html",
-            "title": "Grid testbed page"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2003",
-          "event": "MIT CSAIL deployed Roofnet in spring 2003. It was a self-configuring multi-hop 802.11b mesh of over 30 volunteer-hosted rooftop nodes near campus, and students used it with real traffic.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.technologyreview.com/2003/08/29/234123/networking-from-the-rooftop/",
-            "title": "Networking from the rooftop"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2009-04",
-          "event": "The Guifi.net Foundation registered as a telecom operator with the Spanish regulator CMT.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Guifi.net",
-            "title": "Guifi.net"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2019-08",
-          "event": "Freifunk reported over 41,000 access points in about 400 local communities. guifi.net, a separate network, passed 37,000 active nodes in 2021-12. Several independent community mesh networks are in routine use.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Freifunk",
-            "title": "Freifunk"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2003,
-          "statement": "Mesh Networks: innovation trigger, plateau in 2-5 years",
-          "verdict": "miss",
-          "about": {
-            "title": "Mesh networking",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2003-007"
-        },
-        {
-          "year": 2005,
-          "statement": "By the end of 2005, wireless mesh networks will have appeared in several major urban centers throughout Northern Europe, the United States and Asia.",
-          "verdict": "partial",
-          "about": {
-            "title": "Mesh networking",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2005-006"
-        },
-        {
-          "year": 2012,
-          "statement": "Mesh networking becomes mainstream around 2017",
-          "verdict": "unfalsifiable",
-          "about": {
-            "title": "Mesh networking",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2012-031"
-        },
-        {
-          "year": 2014,
-          "statement": "Mesh networks rely on bluetooth and WiFi rather than cellular infrastructure.",
-          "verdict": "recycled",
-          "about": {
-            "title": "Mesh networking",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2015-023"
-        },
-        {
-          "year": 2022,
-          "statement": "For many years creating a network for exchanging specific types of data was something reserved for the highly technical or for large corporations.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Mesh networking",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-298"
-        },
-        {
-          "year": 2022,
-          "statement": "A mesh network is a group of devices within close proximity that enables fast and efficient data routing.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Mesh networking",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-424"
-        },
-        {
-          "year": 2023,
-          "statement": "For many years, creating a network for exchanging specific types of data was something reserved for the highly technical at really large corporations.",
-          "verdict": "faded",
-          "about": {
-            "title": "Mesh networking",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-498"
-        }
-      ]
-    },
-    "tech:community-based-learning-networks-ecd47e0a-4adc-460f-904b-1e0f63df5406": {
-      "level": 8,
-      "explainer": "community-based-learning-networks",
-      "explainer_text": {
-        "headline": "A matching layer reads skill profiles and connects each learner to people who can help them learn.",
-        "caption": "Knowledge moves through relationships with peers, mentors and local experts, not only down a hierarchy."
-      },
-      "description": [
-        "Community-Based Learning Networks shift knowledge acquisition from hierarchical models to distributed, relationship-driven ecosystems. They use algorithms to connect learners with peers, mentors, and experts, prioritizing human connection for knowledge transfer. Technical infrastructure includes profile analysis, skill mapping, and scheduling coordination, often enhanced by NLP and reputation systems for quality control.",
-        "These networks address limitations in personalized guidance, engagement, and practical application inherent in traditional education. They solve the discovery problem of finding suitable mentors and democratize access to expertise globally. The model supports continuous learning in fast-evolving fields, enabling practitioners to learn from current industry professionals and aligning with skills-based hiring trends.",
-        "Early implementations exist in coding bootcamps and language learning. Research indicates peer support improves retention and skill acquisition. AI optimizes matching, while learning occurs through interaction. Graph-based frameworks are emerging for community detection, supporting the growth of these networks as essential infrastructure for lifelong learning."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1971",
-          "event": "Illich's Deschooling Society proposes 'learning webs' with peer-matching networks and a skills exchange linking learners with partners and skilled people.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Deschooling_Society",
-            "title": "Deschooling Society"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1971-05",
-          "event": "The Learning Exchange (Chicago area) starts as a free matching service modelled on Illich's learning webs; about 1,000 registrants in its first year.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.lrngo.com/blog/2017/01/14",
-            "title": "The Case for Decentralized Connected Learning (Part 2: The Learning Exchange)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2009-03",
-          "event": "italki launches a marketplace where learners find and book native-speaker tutors, who set their own fees, with ratings and reviews.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://venturebeat.com/business/italki-launches-marketplace-for-language-tutors",
-            "title": "italki launches marketplace for language tutors"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2016,
-          "statement": "Crowdlearning",
-          "verdict": "persisted",
-          "about": {
-            "title": "Crowdlearning",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2017-057"
-        },
-        {
-          "year": 2019,
-          "statement": "Crowdlearning",
-          "verdict": "faded",
-          "about": {
-            "title": "Crowdlearning",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-167"
-        }
-      ]
-    },
-    "tech:c2pa-content-credentials-4e597b0d-6942-4cb1-927d-ab90f4fbafe2": {
-      "level": 8,
-      "explainer": "c2pa-content-credentials",
-      "explainer_text": {
-        "headline": "A signed history travels with the file, so tampering leaves evidence.",
-        "caption": "Software can check the signature and show the media's lineage, but an editor that strips the metadata removes that history."
-      },
-      "description": [
-        "C2PA / Content Credentials uses digital signatures and structured manifests to document how a piece of digital media was captured, edited, or synthesized by AI, allowing viewers and platforms to inspect its chain of custody.",
-        "Supported by major camera manufacturers, creative software suites, cloud providers, and frontier AI labs, C2PA is becoming the de facto web provenance standard—paired with durable watermarks to recover credentials when platforms strip file metadata."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2019-11-04",
-          "event": "Adobe, The New York Times Company and Twitter announced the Content Authenticity Initiative to develop an industry standard for digital content attribution.",
-          "confidence": "low",
-          "source": {
-            "url": "https://blog.adobe.com/en/publish/2019/11/04/content-authenticity-initiative",
-            "title": "Introducing the Content Authenticity Initiative"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2020-08-03",
-          "event": "The CAI published the white paper 'Setting the Standard for Content Attribution', which proposes cryptographically sealed assertions and claims for who, what and how.",
-          "confidence": "high",
-          "source": {
-            "url": "https://blog.adobe.com/en/publish/2020/08/03/cai-achieves-milestone-white-paper-sets-the-standard-for-content-attribution",
-            "title": "CAI Achieves Milestone: White Paper Sets the Standard for Content Attribution"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2020-10-20",
-          "event": "Adobe unveiled a preview of the CAI attribution tool in Photoshop and Behance, available to select customers in pre-release.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.adobe.com/en/publish/2020/10/20/content-authenticity-initiative-unveils-content-attribution-tool-within-photoshop-behance",
-            "title": "The Content Authenticity Initiative unveils content attribution tool within Photoshop and Behance"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2020-12-08",
-          "event": "Adobe, Qualcomm and Truepic showed the first end-to-end CAI implementation, from capture through Photoshop editing to publishing. A photojournalist took the first photos with it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://contentauthenticity.org/blog/restoring-trust-in-the-age-of-disinformation-the-cai-year-in-review-2020",
-            "title": "Restoring Trust in the Age of (Dis)Information: The CAI Year in Review 2020"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2021-10-26",
-          "event": "Adobe released Content Credentials in beta to all Photoshop users, with Behance and Adobe Stock support and the Verify site.",
-          "confidence": "high",
-          "source": {
-            "url": "https://contentauthenticity.org/blog/a-new-chapter-for-content-authenticity-photoshop-at-adobe-max-2021",
-            "title": "A new chapter for content authenticity: Photoshop at Adobe MAX 2021"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-10-18",
-          "event": "Adobe made Content Credentials available to all individual Creative Cloud subscribers in Photoshop, after the 2021 beta.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.adobe.com/en/publish/2022/10/18/major-steps-forward-cai-partnerships-leica-nikon-new-content-credentials-features-photoshop-beyond-max-2022",
-            "title": "Major steps forward for the CAI: partnerships with Leica and Nikon, new Content Credentials features in Photoshop and beyond"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2020,
-          "statement": "Blockchains can be used as a universal index of content authorship and edits.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Content Provenance and Permanent Archiving",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-371"
-        },
-        {
-          "year": 2021,
-          "statement": "Blockchains can be used as a universal index of content authorship and edits.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Content Provenance and Permanent Archiving",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-331"
-        },
-        {
-          "year": 2022,
-          "statement": "Blockchain-based applications are being used to track the origins of content online and permanently store original assets, improving the ability of consumers and businesses to authenticate information.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Provenance and Authentication",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-396"
-        },
-        {
-          "year": 2023,
-          "statement": "Blockchain-based applications that track origins of digital content and permanently store original assets have been in use for years, and are now maturing.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Digital Content Provenance and Authentication",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-250"
-        },
-        {
-          "year": 2024,
-          "statement": "As more and more platforms adopt AI, it becomes increasingly important for users to be able to verify the origin and authenticity of digital content.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Content Provenance and Authentication",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-125"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of artificial intelligence and sophisticated content manipulation tools has created new challenges for businesses in verifying the authenticity of digital media.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Content Provenance and Authentication",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-146"
         }
       ]
     },
@@ -18842,6 +18510,517 @@
         }
       ]
     },
+    "tech:content-provenance-watermarking-for-multimodal-media-9caad582-e528-438d-aecc-3eb3de32b64a": {
+      "level": 8,
+      "explainer": "content-provenance-watermarking-for-multimodal-media",
+      "explainer_text": {
+        "headline": "Each capture, edit and repackaging adds a signed record, so a file's origin can be checked.",
+        "caption": "Viewers can inspect that lineage and watermarks can help flag synthetic media, though stripped metadata or re-encoding can still break the chain."
+      },
+      "description": [
+        "Multimodal provenance stacks combine invisible watermarks, signed manifests (C2PA), and tamper-evident logs so every media asset carries a verifiable birth certificate. Cameras or render engines attach hashes plus sensor telemetry at capture; editing apps append entries describing color grading, caption edits, or AI upscaling; distribution platforms re-sign the manifest when packaging for broadcast or social. Viewers can click a badge to inspect the asset’s lineage, while automated filters down-rank media lacking provenance during breaking-news cycles.",
+        "Newsrooms, memory institutions, and AI labs are piloting joint pipelines: the BBC, Adobe, Microsoft, and Leica are embedding C2PA metadata directly into cameras; YouTube experiments with provenance badges for political content; and Hollywood unions want smart contracts that log how AI-generated shots enter a production. For generative models, watermarks baked into latent spaces allow detectors to flag synthetic assets even after compression, offering regulators a way to enforce disclosure rules.",
+        "The ecosystem sits at TRL 5: standards exist, but adoption and interoperability remain uneven. Some devices strip metadata, adversaries can crop or re-encode to break chains, and privacy advocates worry about geodata leaks. In response, the Coalition for Content Provenance and Authenticity, W3C, and ISO are finalizing manifest schemas, while watermark researchers pursue resilient frequency-domain methods. As elections and Hollywood labor agreements increasingly mandate provenance, expect these cryptographic supply chains to become default infrastructure for trustworthy storytelling."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1993",
+          "event": "Tirkel, Rankin, Van Schyndel, Osborne and others demonstrated embedding and extraction of a spread-spectrum digital watermark ('Electronic Water Mark', DICTA 93, Macquarie University).",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Digital_watermarking",
+            "title": "Digital watermarking"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1994-02",
+          "event": "Gary Friedman (NASA JPL) proposed a digital camera that signs each image with a private key so anyone can verify it was not altered.",
+          "confidence": "high",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19940027964",
+            "title": "The trustworthy digital camera: Restoring credibility to the photographic image"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2020-10-20",
+          "event": "Adobe and the CAI unveiled a preview of an attribution tool for Photoshop and Behance that adds tamper-evident creator and edit-history data, for select customers in pre-release.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.adobe.com/en/publish/2020/10/20/content-authenticity-initiative-unveils-content-attribution-tool-within-photoshop-behance",
+            "title": "The Content Authenticity Initiative unveils content attribution tool within Photoshop and Behance"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2021-10-26",
+          "event": "Content Credentials released in beta to all Photoshop users, with Behance, Adobe Stock and the CAI Verify site supporting them.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://contentauthenticity.org/blog/a-new-chapter-for-content-authenticity-photoshop-at-adobe-max-2021",
+            "title": "A New Chapter for Content Authenticity: Photoshop at Adobe MAX 2021"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2023-10-26",
+          "event": "Leica launched the M11-P, the first camera with Content Credentials (C2PA) built in, on sale globally from the launch day.",
+          "confidence": "high",
+          "source": {
+            "url": "https://blog.adobe.com/en/publish/2023/10/26/leica-launches-world-first-camera-with-content-credentials-built-in",
+            "title": "Leica launches world's first camera with Content Credentials built in"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Blockchain-based applications that track origins of digital content and permanently store original assets have been in use for years, and are now maturing.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Digital Content Provenance and Authentication",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-250"
+        },
+        {
+          "year": 2024,
+          "statement": "As more and more platforms adopt AI, it becomes increasingly important for users to be able to verify the origin and authenticity of digital content.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Content Provenance and Authentication",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-125"
+        },
+        {
+          "year": 2025,
+          "statement": "The rise of artificial intelligence and sophisticated content manipulation tools has created new challenges for businesses in verifying the authenticity of digital media.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Content Provenance and Authentication",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-146"
+        }
+      ]
+    },
+    "tech:spatial-operating-systems-5588c35c-e746-41d7-ada9-3de95fd3aa91": {
+      "level": 8,
+      "explainer": "spatial-operating-systems",
+      "explainer_text": {
+        "headline": "A spatial operating system pins apps and data to places in the room, not to a screen.",
+        "caption": "A maintenance guide can stay on its machine while the wearer moves, and still be there in a later session on another device."
+      },
+      "description": [
+        "Spatial operating systems organize applications and data within three-dimensional physical space, moving beyond the limitations of flat, screen-bound interfaces. Their core innovation lies in maintaining persistent spatial anchors, allowing digital objects to remain fixed to specific real-world locations across sessions and devices. This necessitates advanced environment mapping, precise localization, and distributed state management, processing inputs from depth cameras, IMUs, and environmental scanners, while supporting novel interaction methods like eye tracking, gestures, and voice.",
+        "These architectures address the cognitive overhead of context-switching between physical and digital realms in current mixed reality workflows. By enabling 'reality-resident computing,' spatial OS allow digital tools and information to exist stably within a user's environment, facilitating intuitive collaboration and new application models like persistent spatial annotations. This is particularly relevant for industries like manufacturing and healthcare, where overlaying digital information onto physical workspaces is crucial.",
+        "While still largely in development, early prototypes are emerging in industrial settings, showcasing applications such as spatial maintenance guides and full-scale architectural model manipulation. These systems are poised to become foundational for ambient computing, dissolving the boundaries between physical and digital spaces. However, widespread adoption is contingent on advancements in wearable hardware, particularly field-of-view, resolution, and battery life."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2003-06",
+          "event": "Simon Greenwold's MIT thesis defined spatial computing as interaction in which the machine retains and manipulates referents to real objects and spaces.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Spatial_computing",
+            "title": "Spatial computing"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2015-01-21",
+          "event": "Microsoft unveiled HoloLens with Windows Holographic and demonstrated it working with spatial mapping to the press.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Microsoft_HoloLens",
+            "title": "Microsoft HoloLens"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-03-30",
+          "event": "Microsoft shipped the HoloLens Development Edition with Windows Holographic to developers in the US and Canada at US$3,000.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Microsoft_HoloLens",
+            "title": "Microsoft HoloLens"
+          }
+        }
+      ]
+    },
+    "tech:spatial-journalism-d65b695f-6a11-4a9e-a6e6-d59d4cf39810": {
+      "level": 7,
+      "explainer": "spatial-journalism",
+      "explainer_text": {
+        "headline": "Volumetric video records a news scene in 3D, so the viewer can move around inside it.",
+        "caption": "With spatial audio, a distant event can feel present instead of staying behind a flat screen."
+      },
+      "description": [
+        "Spatial journalism immerses audiences in news events using volumetric video and spatial audio, creating a sense of embodied presence. This technology captures environments and subjects in 3D, allowing viewers to explore scenes with six degrees of freedom, moving beyond traditional flat screens. It addresses the empathy gap in reporting by enabling viewers to experience distant events, such as humanitarian crises or environmental disasters, as if they were present.",
+        "This approach is particularly valuable for underreported stories from remote or inaccessible regions. By transforming abstract statistics into tangible human experiences, spatial journalism aims to foster greater awareness and encourage action on global issues. Early implementations have emerged from collaborations between media outlets and immersive studios, with content distributed via VR headsets, WebXR platforms, and location-based installations.",
+        "As capture hardware becomes more accessible and distribution expands to mainstream devices, spatial journalism is poised to become a standard documentary tool. Its ability to create detailed 3D archives also offers a new form of historical documentation for future generations."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1980-06",
+          "event": "Marvin Minsky published 'Telepresence' in OMNI. The essay states the principle of high-quality sensory feedback that gives a person the sense of being present at a distant place. This is the presence principle that immersive news relies on.",
+          "confidence": "low",
+          "source": {
+            "url": "https://web.mit.edu/dxh/www/marvin/web.media.mit.edu/%7Eminsky/papers/Telepresence.html",
+            "title": "Telepresence (OMNI, June 1980)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1995-03-31",
+          "event": "UCSD filed the 'Immersive video' patent (Moezzi, Katkere, Jain; priority 1995-03-31). It describes how multiple video views of a real scene are combined into a 3D video from which a viewer picks any viewpoint and watches a broadcast event as if present.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US5850352A",
+            "title": "US5850352A - Immersive video, including video hypermosaicing to generate from multiple video views of a scene a three-dimensional video mosaic"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2010",
+          "event": "de la Peña, Weil, Slater and colleagues published immersive journalism with a demonstration that puts participants in a first-person, embodied news scene (an offshore prison interrogation room).",
+          "confidence": "low",
+          "source": {
+            "url": "https://diposit.ub.edu/dspace/handle/2445/52803",
+            "title": "Immersive journalism: immersive virtual reality for the first-person experience of news"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-03",
+          "event": "Emblematic Group and PBS Frontline premiered After Solitary (Solitary Confinement) at SXSW. It combines photogrammetry and volumetric capture of a solitary cell, which viewers walk around, and it won the SXSW Jury Award.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://emblematicgroup.com/experiences/solitary-confinement",
+            "title": "Solitary Confinement (After Solitary)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2018-09",
+          "event": "The New York Times released a volumetric AR piece, Ashley Graham, in its iOS and Android app for New York Fashion Week. Metastage captured it with Microsoft's Mixed Reality Capture Studio and more than 100 cameras, and readers could view it from any angle.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.moguravr.com/nyt-model-ar/",
+            "title": "NYT model AR (Ashley Graham volumetric AR)"
+          }
+        }
+      ]
+    },
+    "tech:community-networks-mesh-connectivity-ac14744a-ebf3-4e93-a5ab-ec0b8a368e5c": {
+      "level": 9,
+      "explainer": "community-networks-mesh-connectivity",
+      "explainer_text": {
+        "headline": "Locally owned nodes relay for each other, so traffic can route around a failed one.",
+        "caption": "Communities can build and maintain their own network step by step, including where commercial investment is lacking."
+      },
+      "description": [
+        "Community networks represent a fundamental shift in telecommunications, moving from centralized models to cooperative, locally-owned systems. They utilize mesh topologies where nodes connect to multiple others, creating a self-healing network resilient to single points of failure. Technical foundations often combine WiFi, LoRa, and TV white space spectrum, enabling incremental deployment and reducing reliance on expensive backhaul.",
+        "These networks are crucial for bridging the digital divide, particularly in underserved rural and low-income urban areas where commercial investment is lacking. By empowering local populations to build and maintain their own infrastructure, costs are dramatically reduced, and network priorities align with community needs. This fosters \"digital sovereignty,\" allowing communities control over their digital infrastructure and data.",
+        "Hundreds of initiatives globally demonstrate the viability of these models, with some deployments, such as those in Mexico, serving thousands. Ongoing research into protocols and integration with technologies like blockchain (as seen in 2023 work) suggests continued technical evolution. As connectivity demands rise, community-owned mesh networks offer a scalable, resilient complement to traditional infrastructure, especially where conventional approaches have failed."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1964-08",
+          "event": "RAND published Paul Baran's 'On Distributed Communications' memoranda. They describe a distributed, redundantly connected network that survives node and link loss and uses adaptive store-and-forward routing.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.rand.org/pubs/research_memoranda/RM3420.html",
+            "title": "On Distributed Communications"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2000-07",
+          "event": "Consume.net published a plan for a new, user-constructed network. Each node would hold a router and link over cheap 802.11 wireless Ethernet.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://bak.spc.org/consume",
+            "title": "consume.net project plan (created 25.07.2000)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2000",
+          "event": "MIT LCS Grid project, testbed version 1 (summer 2000): a handful of laptops with wireless cards ran an initial DSDV multi-hop routing implementation, built and debugged in the lab.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pdos.csail.mit.edu/archive/grid/testbed.html",
+            "title": "Grid testbed page"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2000-09",
+          "event": "Grid testbed version 2 (fall 2000 to spring 2001): mini-desktop Linux machines spread over the 5th floor of the lab, with no wired connection, reached the Internet only through wireless multi-hop DSDV routing.",
+          "confidence": "low",
+          "source": {
+            "url": "https://pdos.csail.mit.edu/archive/grid/testbed.html",
+            "title": "Grid testbed page"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2003",
+          "event": "MIT CSAIL deployed Roofnet in spring 2003. It was a self-configuring multi-hop 802.11b mesh of over 30 volunteer-hosted rooftop nodes near campus, and students used it with real traffic.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.technologyreview.com/2003/08/29/234123/networking-from-the-rooftop/",
+            "title": "Networking from the rooftop"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2009-04",
+          "event": "The Guifi.net Foundation registered as a telecom operator with the Spanish regulator CMT.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Guifi.net",
+            "title": "Guifi.net"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019-08",
+          "event": "Freifunk reported over 41,000 access points in about 400 local communities. guifi.net, a separate network, passed 37,000 active nodes in 2021-12. Several independent community mesh networks are in routine use.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Freifunk",
+            "title": "Freifunk"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2003,
+          "statement": "Mesh Networks: innovation trigger, plateau in 2-5 years",
+          "verdict": "miss",
+          "about": {
+            "title": "Mesh networking",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2003-007"
+        },
+        {
+          "year": 2005,
+          "statement": "By the end of 2005, wireless mesh networks will have appeared in several major urban centers throughout Northern Europe, the United States and Asia.",
+          "verdict": "partial",
+          "about": {
+            "title": "Mesh networking",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2005-006"
+        },
+        {
+          "year": 2012,
+          "statement": "Mesh networking becomes mainstream around 2017",
+          "verdict": "unfalsifiable",
+          "about": {
+            "title": "Mesh networking",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2012-031"
+        },
+        {
+          "year": 2014,
+          "statement": "Mesh networks rely on bluetooth and WiFi rather than cellular infrastructure.",
+          "verdict": "recycled",
+          "about": {
+            "title": "Mesh networking",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2015-023"
+        },
+        {
+          "year": 2022,
+          "statement": "For many years creating a network for exchanging specific types of data was something reserved for the highly technical or for large corporations.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Mesh networking",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-298"
+        },
+        {
+          "year": 2022,
+          "statement": "A mesh network is a group of devices within close proximity that enables fast and efficient data routing.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Mesh networking",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-424"
+        },
+        {
+          "year": 2023,
+          "statement": "For many years, creating a network for exchanging specific types of data was something reserved for the highly technical at really large corporations.",
+          "verdict": "faded",
+          "about": {
+            "title": "Mesh networking",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-498"
+        }
+      ]
+    },
+    "tech:gaming-as-cultural-technology-export-c55ec87d-69e9-46e0-ad94-8e35e00246af": {
+      "level": 9,
+      "explainer": "gaming-as-cultural-technology-export",
+      "explainer_text": {
+        "headline": "Japanese gaming exports a whole ecosystem, earning from hardware, ongoing subscriptions and mobile games.",
+        "caption": "Japan's government treats this overseas revenue as a growth pillar, and Nintendo's Switch 2, launched in 2025, reached 26.35 million units sold by September 2026."
+      },
+      "description": [
+        "Gaming has emerged as a significant Japanese cultural technology, generating substantial revenue across multiple streams. Unlike other cultural exports like anime or manga, gaming encompasses a broader ecosystem, including hardware sales, ongoing subscription services, and the vast mobile gaming market. Major Japanese firms like Capcom, known for franchises such as Monster Hunter and Resident Evil, consistently report strong financial results, underscoring the industry's commercial viability.",
+        "The success is further evidenced by hardware sales. Nintendo's Switch 2, launched in 2025, has already achieved 26.35 million units sold by September 2026, complementing the original Switch's impressive 157.20 million units. This demonstrates a robust and ongoing consumer demand for Japanese gaming hardware.",
+        "Furthermore, the Japanese government officially recognizes gaming as a key growth pillar, actively supporting its overseas content sales. This national policy, targeting international revenue for games and anime, aligns with the industry's commercial performance and positions gaming as a strategic element of Japan's economic future."
+      ],
+      "history": [
+        {
+          "level": 8,
+          "reached_on": "1975-09-12",
+          "event": "Epoch released TV Tennis Electrotennis, the first video game console released in Japan, at 19,000 yen.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/TV_Tennis_Electrotennis",
+            "title": "TV Tennis Electrotennis"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "1990",
+          "event": "Japanese firms (Nintendo's NES, then Sony's PlayStation and others) led the world games market through the 1990s. Several Japanese suppliers sold hardware and software worldwide.",
+          "confidence": "low",
+          "source": {
+            "url": "https://nippon.com/en/in-depth/a04103",
+            "title": "Video Games: A Winning Strategy for Japan"
+          }
+        }
+      ]
+    },
+    "tech:community-based-learning-networks-ecd47e0a-4adc-460f-904b-1e0f63df5406": {
+      "level": 8,
+      "explainer": "community-based-learning-networks",
+      "explainer_text": {
+        "headline": "A matching layer reads skill profiles and connects each learner to people who can help them learn.",
+        "caption": "Knowledge moves through relationships with peers, mentors and local experts, not only down a hierarchy."
+      },
+      "description": [
+        "Community-Based Learning Networks shift knowledge acquisition from hierarchical models to distributed, relationship-driven ecosystems. They use algorithms to connect learners with peers, mentors, and experts, prioritizing human connection for knowledge transfer. Technical infrastructure includes profile analysis, skill mapping, and scheduling coordination, often enhanced by NLP and reputation systems for quality control.",
+        "These networks address limitations in personalized guidance, engagement, and practical application inherent in traditional education. They solve the discovery problem of finding suitable mentors and democratize access to expertise globally. The model supports continuous learning in fast-evolving fields, enabling practitioners to learn from current industry professionals and aligning with skills-based hiring trends.",
+        "Early implementations exist in coding bootcamps and language learning. Research indicates peer support improves retention and skill acquisition. AI optimizes matching, while learning occurs through interaction. Graph-based frameworks are emerging for community detection, supporting the growth of these networks as essential infrastructure for lifelong learning."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1971",
+          "event": "Illich's Deschooling Society proposes 'learning webs' with peer-matching networks and a skills exchange linking learners with partners and skilled people.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Deschooling_Society",
+            "title": "Deschooling Society"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1971-05",
+          "event": "The Learning Exchange (Chicago area) starts as a free matching service modelled on Illich's learning webs; about 1,000 registrants in its first year.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.lrngo.com/blog/2017/01/14",
+            "title": "The Case for Decentralized Connected Learning (Part 2: The Learning Exchange)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2009-03",
+          "event": "italki launches a marketplace where learners find and book native-speaker tutors, who set their own fees, with ratings and reviews.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://venturebeat.com/business/italki-launches-marketplace-for-language-tutors",
+            "title": "italki launches marketplace for language tutors"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2016,
+          "statement": "Crowdlearning",
+          "verdict": "persisted",
+          "about": {
+            "title": "Crowdlearning",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2017-057"
+        },
+        {
+          "year": 2019,
+          "statement": "Crowdlearning",
+          "verdict": "faded",
+          "about": {
+            "title": "Crowdlearning",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-167"
+        }
+      ]
+    },
+    "tech:portuguese-language-foundation-models-sabi-4b770efe-01be-46d1-8566-f720c63ea29c": {
+      "level": 8,
+      "explainer": "portuguese-language-foundation-models-sabia",
+      "explainer_text": {
+        "headline": "Sabiá is built around Portuguese text, shaped by a four-stage training pipeline.",
+        "caption": "Businesses get advanced Portuguese language processing under Brazilian control, through a commercial API priced in reais."
+      },
+      "description": [
+        "Maritaca AI, a startup originating from Unicamp, specializes in developing large language models (LLMs) trained exclusively on Portuguese text. Their Sabiá family of models has seen significant advancement, with the latest offerings in 2026 including Sabiazinho-4, Sabiá-4, Sabiá-4 Thinking, and the new S5 model featuring a 1 million token context window. These models are available through a commercial API, with pricing listed in Brazilian Reais per million tokens.",
+        "The development of Sabiá-4 and its successors utilizes a sophisticated four-stage training pipeline. The company's focus on Portuguese ensures that advanced AI capabilities remain under Brazilian control, offering a distinct advantage for local markets and businesses. The progression from Sabiá-3, which demonstrated accuracy comparable to GPT-4o on numerous exams and offered a significantly lower cost per token, to the current S5 model highlights Maritaca's commitment to performance and cost-efficiency.",
+        "As of 2026, Maritaca's API offerings clearly indicate a mature commercial deployment. The removal of Sabiá-3 from the pricing page and the introduction of S5 as the newest release signify a product lifecycle that has moved beyond prototype stages into widespread market adoption. The availability of these models via API, with clear pricing structures, positions Maritaca AI as a key player in providing localized, high-performance LLM solutions."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2023-04-16",
+          "event": "Maritaca AI authors posted the Sabiá paper. Portuguese continued pretraining of GPT-J and LLaMA was tested on the 14 Poeta datasets, and Sabiá-65B performed on par with GPT-3.5-turbo.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/2304.07880",
+            "title": "Sabiá: Portuguese Large Language Models"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2023-05",
+          "event": "Maritaca AI launched the MariTalk chatbot, built on its Sabiá models, free to the public. Real users overloaded the servers, and companies sent about ten enquiries a week.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://sbtnews.sbt.com.br/noticia/tecnologia/mirando-a-open-ai-pesquisadores-da-unicamp-desenvolvem-chat-gpt-e-dall-e-brasileiros",
+            "title": "Pesquisadores da Unicamp desenvolvem ChatGPT e DALL-E brasileiros"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2024-03-14",
+          "event": "The Sabiá-2 technical report states Maritaca offers Sabiá-2 Medium at a per-token price 10 times below GPT-4. The Sabiá-3 report lists the Sabiá-2 Medium version as 2024-03-13. This is the earliest dated paid offering I could prove.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/2403.09887",
+            "title": "Sabiá-2: A New Generation of Portuguese Large Language Models"
+          }
+        }
+      ]
+    },
     "tech:media-literacy-4627472d-85c3-40fd-b62c-56af3b2ba199": {
       "level": 6,
       "explainer": "media-literacy",
@@ -18935,185 +19114,6 @@
             "relation": "broader"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-527"
-        }
-      ]
-    },
-    "tech:portuguese-language-foundation-models-sabi-4b770efe-01be-46d1-8566-f720c63ea29c": {
-      "level": 8,
-      "explainer": "portuguese-language-foundation-models-sabia",
-      "explainer_text": {
-        "headline": "Sabiá is built around Portuguese text, shaped by a four-stage training pipeline.",
-        "caption": "Businesses get advanced Portuguese language processing under Brazilian control, through a commercial API priced in reais."
-      },
-      "description": [
-        "Maritaca AI, a startup originating from Unicamp, specializes in developing large language models (LLMs) trained exclusively on Portuguese text. Their Sabiá family of models has seen significant advancement, with the latest offerings in 2026 including Sabiazinho-4, Sabiá-4, Sabiá-4 Thinking, and the new S5 model featuring a 1 million token context window. These models are available through a commercial API, with pricing listed in Brazilian Reais per million tokens.",
-        "The development of Sabiá-4 and its successors utilizes a sophisticated four-stage training pipeline. The company's focus on Portuguese ensures that advanced AI capabilities remain under Brazilian control, offering a distinct advantage for local markets and businesses. The progression from Sabiá-3, which demonstrated accuracy comparable to GPT-4o on numerous exams and offered a significantly lower cost per token, to the current S5 model highlights Maritaca's commitment to performance and cost-efficiency.",
-        "As of 2026, Maritaca's API offerings clearly indicate a mature commercial deployment. The removal of Sabiá-3 from the pricing page and the introduction of S5 as the newest release signify a product lifecycle that has moved beyond prototype stages into widespread market adoption. The availability of these models via API, with clear pricing structures, positions Maritaca AI as a key player in providing localized, high-performance LLM solutions."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "2023-04-16",
-          "event": "Maritaca AI authors posted the Sabiá paper. Portuguese continued pretraining of GPT-J and LLaMA was tested on the 14 Poeta datasets, and Sabiá-65B performed on par with GPT-3.5-turbo.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/2304.07880",
-            "title": "Sabiá: Portuguese Large Language Models"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2023-05",
-          "event": "Maritaca AI launched the MariTalk chatbot, built on its Sabiá models, free to the public. Real users overloaded the servers, and companies sent about ten enquiries a week.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://sbtnews.sbt.com.br/noticia/tecnologia/mirando-a-open-ai-pesquisadores-da-unicamp-desenvolvem-chat-gpt-e-dall-e-brasileiros",
-            "title": "Pesquisadores da Unicamp desenvolvem ChatGPT e DALL-E brasileiros"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2024-03-14",
-          "event": "The Sabiá-2 technical report states Maritaca offers Sabiá-2 Medium at a per-token price 10 times below GPT-4. The Sabiá-3 report lists the Sabiá-2 Medium version as 2024-03-13. This is the earliest dated paid offering I could prove.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/2403.09887",
-            "title": "Sabiá-2: A New Generation of Portuguese Large Language Models"
-          }
-        }
-      ]
-    },
-    "tech:digital-destination-twins-231f2626-f5ba-4446-a903-7fd4b24109a3": {
-      "level": 7,
-      "explainer": "digital-destination-twins",
-      "explainer_text": {
-        "headline": "A virtual copy of a destination lets managers try a crowd plan before putting it on the streets.",
-        "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
-      },
-      "description": [
-        "Digital destination twins are sophisticated virtual replicas of tourist destinations, integrating 3D modeling, real-time data (IoT, mobile, social media), and simulation technologies. They create a dynamic digital mirror of a city or region, using GIS, computer vision, and machine learning to render visitor movements, infrastructure use, and environmental conditions. These living simulations go beyond static maps, reflecting current conditions and projecting future scenarios to address challenges like overtourism.",
-        "By enabling destination managers to visualize and anticipate crowd dynamics, these twins facilitate proactive optimization. Planners can test scenarios like adjusting attraction hours or redirecting visitors in the virtual environment before physical implementation. This transforms reactive management into proactive strategies, allowing for more even visitor distribution, identification of infrastructure bottlenecks, and better resource management. Applications include real-time capacity monitoring, predictive modeling of visitor patterns, and emergency planning.",
-        "Early implementations in major tourist cities are integrating smart city data with tourism metrics. The technology supports sustainable tourism by calculating environmental footprints of different visitor scenarios and optimizing resource collection. As destinations balance economic recovery with sustainability, digital twins are becoming essential for data-driven management, with future convergence with AR suggesting enhanced individual tourist experiences."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2021",
-          "event": "Yang et al. formulated a digital-twin-based smart cultural tourism service scenario for the city of Guilin, a theoretical design study.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/html/2502.00002v1",
-            "title": "Digital twins in tourism: a systematic literature review"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2024-03-07",
-          "event": "The Dénia city council runs a tourism digital twin built with Invat·tur and Esri. It uses municipal data and pedestrian-count and tourist-concentration data, and several departments (IT, Urban Planning, Beaches, Environment, Local Police) use it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.esmartcity.es/2024/03/07/gemelo-digital-denia-monitoriza-datos-turisticos-mejorar-planificacion-gestion-promocion-destino",
-            "title": "Gemelo digital de Denia monitoriza datos turísticos para mejorar la planificación, gestión y promoción del destino"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        }
-      ]
-    },
-    "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f": {
-      "level": 7,
-      "explainer": "accessible-tourism-assistants",
-      "explainer_text": {
-        "headline": "The assistant matches places and routes to a traveler’s needs, then reroutes when something is disrupted.",
-        "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
-      },
-      "description": [
-        "AI tools that personalize travel planning and navigation for travelers with disabilities, integrating AI, geospatial mapping, and assistive technologies. These systems combine computer vision, NLP, and machine learning to analyze accessibility features and user needs, creating detailed maps of accessible routes and venues. They address the significant barriers faced by travelers with disabilities, offering end-to-end journey support from research to real-time navigation.",
-        "These assistants fill a critical gap in the travel industry, which has historically underserved the global population with disabilities. Traditional resources lack the granular, reliable accessibility information needed for confident travel planning. The technology provides real-time alerts for disruptions and dynamic rerouting, enhancing user independence and safety. For tourism operators, it offers a competitive advantage by enabling better preparation for guests with specific needs.",
-        "Early implementations are seen in major cities and tourism hubs, with collaborations between governments and advocacy groups. Transportation networks and booking platforms are incorporating accessibility routing and filters. The technology shows promise with augmented reality for complex environments. As awareness of inclusive tourism grows, investment is increasing, pointing towards a future where accessibility data is as fundamental as pricing and availability."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2010-12",
-          "event": "Simon Darcy (UTS) surveyed 566 people with disabilities. He found that the type of disability and the level of support needs determine which accessibility criteria and information formats a traveler needs. This is the principle behind detailed, personalized accessibility information.",
-          "confidence": "low",
-          "source": {
-            "url": "https://opus.lib.uts.edu.au/handle/10453/13991",
-            "title": "Inherent complexity: Disability, accessible tourism and accommodation information preferences"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2011-03",
-          "event": "Buhalis and Michopoulou drew on 16 focus groups to propose ICT with profiling and personalisation. With it, travelers with disabilities state their needs and destinations give matching accessibility information. The paper is a design study with no system test.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://staffprofiles.bournemouth.ac.uk/display/journal-article/15141",
-            "title": "Information-enabled tourism destination marketing: Addressing the accessibility market"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2014-10",
-          "event": "UW Makeability Lab presented Tohme at UIST 2014. It combines crowdsourcing, computer vision and machine learning to find curb ramps in Google Street View scenes (1,086 scenes, four cities). The CV part alone found 67% of curb ramps.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://makeabilitylab.cs.washington.edu/media/publications/Hara_TohmeDetectingCurbRampsInGoogleStreetViewUsingCrowdsourcingComputerVisionAndMachineLearning_UIST2014.pdf",
-            "title": "Tohme: Detecting Curb Ramps in Google Street View Using Crowdsourcing, Computer Vision, and Machine Learning"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2025-09",
-          "event": "OmniAcc paper (arXiv 2509.07220, 2025-09-08) describes a prototype combining GPT-4, satellite imagery and OpenStreetMap to map wheelchair-accessible features, with personalized routing, hands-free navigation and accessibility Q&A. Crosswalk detection accuracy was 97.5%.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.arxiv.org/abs/2509.07220",
-            "title": "OmniAcc: Personalized Accessibility Assistant Using Generative AI"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2025-11-25",
-          "event": "University of Turin reported CARES, an AI-driven trip planner for autistic adults. It plans personalized itineraries from the sensory features of places. The team tested it with 14 autistic adults (IJHCS, DOI 10.1016/j.ijhcs.2025.103696).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1016/j.ijhcs.2025.103696",
-            "title": "Human-centered AI for inclusive tourism: enhancing travel planning for adults with autism spectrum disorder"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2026-02-18",
-          "event": "Experience Grand Rapids launched an AI accessibility travel agent, built with Wheel the World, for travelers with disabilities in Kent County, Michigan. It answers trip-planning and accessibility questions about hotels, restaurants and attractions. It says it is the first destination to do so.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.experiencegr.com/media-articles/post/first-in-the-world-to-launch-ai-accessibility-travel-tool/",
-            "title": "Experience Grand Rapids partners with Wheel the World to help travelers with disabilities plan with confidence"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Several new tools aim to use AI to help empower people with disabilities.",
-          "verdict": null,
-          "about": {
-            "title": "AI-Empowered People",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-094"
         }
       ]
     },
