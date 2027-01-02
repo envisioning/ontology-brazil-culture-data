@@ -17119,23 +17119,13 @@
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1987",
-          "event": "Apple's Knowledge Navigator concept video showed a tablet whose user converses by voice with an animated 'butler' software agent. The voice assistant was a concept only and was not built.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Knowledge_Navigator",
-            "title": "Knowledge Navigator"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2022-11-17",
-          "event": "The whisper.cpp 'Talk' demo showed spoken conversation with a language model in a browser: speech recognition (Whisper), a GPT-2 reply, and speech output.",
-          "confidence": "low",
+          "reached_on": "1980-01",
+          "event": "Stephen Levinson and Kathleen Shipley of Bell Labs reported a laboratory system that took airline reservation and timetable requests as a spoken dialogue over an ordinary telephone line and answered by voice.",
+          "confidence": "high",
           "source": {
-            "url": "https://github.com/ggerganov/whisper.cpp/discussions/167",
-            "title": "Talk = GPT-2 + Whisper + WASM #167"
+            "url": "https://archive.org/stream/bstj59-1-119/bstj59-1-119_djvu.txt",
+            "title": "A Conversational-Mode Airline Information and Reservation System Using Speech Input and Output"
           }
         },
         {
@@ -17911,12 +17901,12 @@
       "history": [
         {
           "level": 3,
-          "reached_on": "1991-07",
-          "event": "Karl Sims's SIGGRAPH '91 paper reported working experiments in which a user and a computer co-create images, textures and animations. The computer generates mutated alternatives, the user selects the preferred ones, and the process repeats. This shows the key co-creation function in a lab.",
+          "reached_on": "1987-02",
+          "event": "Music Technology reviewed Jam Factory, David Zicarelli's Macintosh program published by Intelligent Music. It took music the user played in and improvised likely variations on it, while the user adjusted how its four Players performed.",
           "confidence": "medium",
           "source": {
-            "url": "https://karlsims.com/papers/siggraph91-backup.html",
-            "title": "Artificial Evolution for Computer Graphics"
+            "url": "https://www.muzines.co.uk/articles/intelligent-music-jam-factory/255",
+            "title": "Intelligent Music Jam Factory (Music Technology, February 1987)"
           }
         },
         {
@@ -18297,6 +18287,90 @@
         }
       ]
     },
+    "tech:crowd-flow-monitoring-5d7e6c4c-cf68-5e5e-adeb-382cc7454472": {
+      "level": 9,
+      "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "Crowd flow monitoring takes readings from sensors placed around a station, street or site. Cameras count heads or estimate how densely people stand. Lidar measures distances with laser pulses and builds a three-dimensional picture without faces, while radio receivers pick up signals from nearby phones. Software turns these readings into live maps, alerts and short forecasts.",
+        "Operators use it mainly to spot dangerous crowding, such as an overfull platform, before it leads to a crush. Radio-based counting has a built-in blind spot: it sees devices, not people."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1987-10-02",
+          "event": "Mitsubishi Electric filed a Japanese patent application, later granted as US 4,924,416, for detecting how crowded an elevator hall is from television camera images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4924416A/en",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2017-11-15",
+          "event": "London Luton Airport chose Xovis, after competitive bidding, to supply 3D sensors and software that track passengers anonymously at its checkpoints.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.aviationpros.com/airport-business/security-safety-compliance/press-release/12381348/xovis-ag-london-luton-airport-chooses-xovis",
+            "title": "London Luton Airport Chooses Xovis"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019-01-30",
+          "event": "A market report announcement listed many vendors of crowd analytics, including NEC, Nokia, Sightcorp, AGT International, CrowdVision and iOmniscient.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://prnewswire.com/news-releases/global-crowd-analytics-market-2018-2019--forecast-2024---key-players-are-nec-nokia--sightcorp-300786615.html",
+            "title": "Global Crowd Analytics Market 2018-2019 & Forecast to 2024"
+          }
+        }
+      ]
+    },
+    "tech:local-content-streaming-platforms-4cedd945-aeb7-4c39-aea1-50f0468ef194": {
+      "level": 8,
+      "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "A regional service licenses or produces films, series and music for a particular audience and delivers them over the internet. Adaptive bitrate streaming detects each viewer's bandwidth and device, then adjusts picture or sound quality to match. Where few people hold bank cards, payment can run through phone operators, prepaid airtime or mobile money. Some offers are free to watch and paid for by advertising.",
+        "The aim is to put local works in front of the audience they are made for. Unlike a service designed around card payments and fast connections, this kind adapts billing and delivery to what viewers can actually use."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "1997-03-07",
+          "event": "Seoul Shinmun reported that Korean broadcasters MBC and KBS were already serving their TV and radio programmes live over the internet, and that SBS had started its own internet service.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.seoul.co.kr/news/1997/03/07/19970307026001",
+            "title": "MBC·KBS이어 SBS도 실시/KBS,주문형 전자뉴스 서비스도 개시"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2006-11",
+          "event": "Rajshri Media launched rajshri.com, a broadband portal that streamed and sold downloads of Indian films and music videos, and put the film Vivah online.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://indiantelevision.com/news-headline/rajshri-launches-broadband-entertainment-portal-to-release-vivah-for-viewers-at-9-90-2/",
+            "title": "Rajshri launches broadband entertainment portal to release Vivah"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Deloitte predicts that in 2014 the number of video-on-demand (VOD) users in Sub-Saharan Africa (SSA) will grow by about one million – despite the lack of broadband infrastructure in the region.",
+          "verdict": null,
+          "about": {
+            "title": "Video on demand in Africa",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2014-010"
+        }
+      ]
+    },
     "tech:video-game-development-technology-c55ec87d-69e9-46e0-ad94-8e35e00246af": {
       "level": 9,
       "description": [
@@ -18345,131 +18419,6 @@
             "url": "https://www.gamedeveloper.com/programming/the-engine-survey-general-results",
             "title": "The Engine Survey: General results"
           }
-        }
-      ]
-    },
-    "tech:crowd-flow-monitoring-5d7e6c4c-cf68-5e5e-adeb-382cc7454472": {
-      "level": 9,
-      "description": [
-        "It is fully proven.",
-        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
-        "Crowd flow monitoring takes readings from sensors placed around a station, street or site. Cameras count heads or estimate how densely people stand. Lidar measures distances with laser pulses and builds a three-dimensional picture without faces, while radio receivers pick up signals from nearby phones. Software turns these readings into live maps, alerts and short forecasts.",
-        "Operators use it mainly to spot dangerous crowding, such as an overfull platform, before it leads to a crush. Radio-based counting has a built-in blind spot: it sees devices, not people."
-      ]
-    },
-    "tech:instant-payment-systems-4564e666-1199-4ea1-9de4-e637cf1bb48b": {
-      "level": 9,
-      "description": [
-        "It is fully proven, and it is the standard choice: 93% of Brazil adult population.",
-        "No record yet: Cost, Barriers, Fiction, Dependencies.",
-        "An instant payment system joins a shared technical platform with common rules that banks and other payment providers follow. A payer orders a transfer, the system passes it between their providers, and the payee can use the money at once. Many systems accept an alias, such as a phone number, in place of an account number.",
-        "The system serves payments that cannot wait for banking hours or later processing. Its built-in limit is finality: a processed payment cannot be revoked, so the payee must be checked before the money leaves."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1965",
-          "event": "IBM chief Thomas J. Watson Jr. describes a terminal at a store or filling station that moves a payment from one account to another at once.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.bankofcanadamuseum.ca/2020/01/where-futurists-feared-to-tread/",
-            "title": "Where Futurists Feared to Tread"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1970-05-18",
-          "event": "Hempstead Bank inventors file the priority patent application for terminals and a central computer that debit a customer's account and credit a merchant's.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US3852571A",
-            "title": "US3852571A - System of transferral of funds"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2001-04-16",
-          "event": "Korea puts its interbank Electronic Banking System into service, and ten banks start round-the-clock electronic banking on it.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.hankookilbo.com/news/article/200104180043959611",
-            "title": "인터넷·PC뱅킹등 연중무휴 \"24시간 은행거래\""
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2014-12",
-          "event": "The Reserve Bank of Australia reports 24/7 fast payment systems in routine operation in Denmark, India, Korea, Singapore, South Africa, Sweden and the United Kingdom.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.rba.gov.au/publications/bulletin/2014/dec/6.html",
-            "title": "Fast Retail Payment Systems (Bulletin, December 2014)"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Consumers live in a next-day Amazon Prime delivery world, one in which Uber instantly shows how far away a ride is.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Instant Payments",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-467"
-        },
-        {
-          "year": 2024,
-          "statement": "Instant reconciliation enables card issuers and merchants to swiftly balance accounts while cardholders enjoy the immediate reflection of transactions in their bank accounts.",
-          "verdict": null,
-          "about": {
-            "title": "Instant Payments",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-585"
-        },
-        {
-          "year": 2025,
-          "statement": "Instant payments are becoming a regulatory requirement and competitive necessity worldwide.",
-          "verdict": null,
-          "about": {
-            "title": "Instant Payments",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-578"
-        }
-      ]
-    },
-    "tech:local-content-streaming-platforms-4cedd945-aeb7-4c39-aea1-50f0468ef194": {
-      "level": 8,
-      "description": [
-        "It works in real use, but commercial use is at an early stage.",
-        "No record yet: Cost, Barriers, Fiction, Dependencies.",
-        "A regional service licenses or produces films, series and music for a particular audience and delivers them over the internet. Adaptive bitrate streaming detects each viewer's bandwidth and device, then adjusts picture or sound quality to match. Where few people hold bank cards, payment can run through phone operators, prepaid airtime or mobile money. Some offers are free to watch and paid for by advertising.",
-        "The aim is to put local works in front of the audience they are made for. Unlike a service designed around card payments and fast connections, this kind adapts billing and delivery to what viewers can actually use."
-      ],
-      "history": [
-        {
-          "level": 8,
-          "reached_on": "2006-11",
-          "event": "Rajshri Media launched rajshri.com, a broadband portal that streamed and sold downloads of Indian films and music videos, and put the film Vivah online.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://indiantelevision.com/news-headline/rajshri-launches-broadband-entertainment-portal-to-release-vivah-for-viewers-at-9-90-2/",
-            "title": "Rajshri launches broadband entertainment portal to release Vivah"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2014,
-          "statement": "Deloitte predicts that in 2014 the number of video-on-demand (VOD) users in Sub-Saharan Africa (SSA) will grow by about one million – despite the lack of broadband infrastructure in the region.",
-          "verdict": null,
-          "about": {
-            "title": "Video on demand in Africa",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2014-010"
         }
       ]
     },
@@ -18568,6 +18517,89 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-278"
+        }
+      ]
+    },
+    "tech:instant-payment-systems-4564e666-1199-4ea1-9de4-e637cf1bb48b": {
+      "level": 9,
+      "description": [
+        "It is fully proven, and it is the standard choice: 93% of Brazil adult population.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "An instant payment system joins a shared technical platform with common rules that banks and other payment providers follow. A payer orders a transfer, the system passes it between their providers, and the payee can use the money at once. Many systems accept an alias, such as a phone number, in place of an account number.",
+        "The system serves payments that cannot wait for banking hours or later processing. Its built-in limit is finality: a processed payment cannot be revoked, so the payee must be checked before the money leaves."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1965",
+          "event": "IBM chief Thomas J. Watson Jr. describes a terminal at a store or filling station that moves a payment from one account to another at once.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.bankofcanadamuseum.ca/2020/01/where-futurists-feared-to-tread/",
+            "title": "Where Futurists Feared to Tread"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1970-05-18",
+          "event": "Hempstead Bank inventors file the priority patent application for terminals and a central computer that debit a customer's account and credit a merchant's.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US3852571A",
+            "title": "US3852571A - System of transferral of funds"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2001-04-16",
+          "event": "Korea puts its interbank Electronic Banking System into service, and ten banks start round-the-clock electronic banking on it.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.hankookilbo.com/news/article/200104180043959611",
+            "title": "인터넷·PC뱅킹등 연중무휴 \"24시간 은행거래\""
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2014-12",
+          "event": "The Reserve Bank of Australia reports 24/7 fast payment systems in routine operation in Denmark, India, Korea, Singapore, South Africa, Sweden and the United Kingdom.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.rba.gov.au/publications/bulletin/2014/dec/6.html",
+            "title": "Fast Retail Payment Systems (Bulletin, December 2014)"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Consumers live in a next-day Amazon Prime delivery world, one in which Uber instantly shows how far away a ride is.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Instant Payments",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-467"
+        },
+        {
+          "year": 2024,
+          "statement": "Instant reconciliation enables card issuers and merchants to swiftly balance accounts while cardholders enjoy the immediate reflection of transactions in their bank accounts.",
+          "verdict": null,
+          "about": {
+            "title": "Instant Payments",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-585"
+        },
+        {
+          "year": 2025,
+          "statement": "Instant payments are becoming a regulatory requirement and competitive necessity worldwide.",
+          "verdict": null,
+          "about": {
+            "title": "Instant Payments",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-578"
         }
       ]
     },
